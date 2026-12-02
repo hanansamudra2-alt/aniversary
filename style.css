@@ -641,3 +641,25 @@ a, button {
         transform: translate(var(--x), 90px) scale(0.3) rotate(45deg);
     }
 }
+/* LOVE CURSOR GRAVITY */
+
+.love-particle {
+    position: fixed;
+    z-index: 99999;
+    pointer-events: none;
+    color: #ff69a6;
+    font-size: 16px;
+    animation: love-fall 1.2s ease-out forwards;
+}
+
+@keyframes love-fall {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(var(--x), 90px) scale(0.2);
+    }
+}
