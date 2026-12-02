@@ -616,3 +616,28 @@ a, button {
     cursor: url("love-cursor.png") 16 27, pointer !important;
 }
 
+
+/* GRAVITY LOVE EFFECT */
+.love-particle {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 99999;
+    pointer-events: none;
+    color: #e98da8;
+    font-size: 15px;
+    animation: love-fall 1.2s ease-out forwards;
+    will-change: transform, opacity;
+}
+
+@keyframes love-fall {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(var(--x), 90px) scale(0.3) rotate(45deg);
+    }
+}
