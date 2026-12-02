@@ -256,32 +256,6 @@
         setInterval(updateCounter, 86400000);
     </script>
 
-/* GRAVITY LOVE CURSOR */
-document.addEventListener("mousemove", function(e) {
-    if (Math.random() > 0.35) return;
-
-    const heart = document.createElement("span");
-
-    heart.className = "love-particle";
-    heart.textContent = "♥";
-
-    heart.style.left = e.clientX + "px";
-    heart.style.top = e.clientY + "px";
-
-    heart.style.setProperty(
-        "--x",
-        (Math.random() * 100 - 50) + "px"
-    );
-
-    heart.style.fontSize =
-        (10 + Math.random() * 12) + "px";
-
-    document.body.appendChild(heart);
-
-    setTimeout(() => {
-        heart.remove();
-    }, 1300);
-});
-
+<script src="script.js"></script>
 </body>
 </html>
